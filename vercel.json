@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "name": "instaspark",
   "framework": "vite",
   "buildCommand": "npm run build:static",
   "outputDirectory": "dist-static"
