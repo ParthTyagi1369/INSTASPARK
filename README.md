@@ -54,6 +54,10 @@ Useful scripts:
 | `npm start`            | Build the frontend and serve the app through Express    |
 | `npm run reset`        | Reset local demo data                                   |
 
+## Deploy to Vercel
+
+Import this repository into Vercel or deploy it with the Vercel CLI. The included `vercel.json` builds the backend-free static version. App data is stored in each visitor's browser and is not shared with the local Express API.
+
 ## Project structure
 
 ```text
